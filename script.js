@@ -121,24 +121,6 @@ function mostrarCarrito() {
     if (totalElemento) {
         totalElemento.innerHTML = "$" + total;
     }
-}
-
-function eliminarProducto(indice) {
-    if (!listaCarrito[indice]) return;
-
-    for (let i = 0; i < listaProductos.length; i++) {
-        if (listaProductos[i].id === listaCarrito[indice].id) {
-            listaProductos[i].stock += listaCarrito[indice].cantidad;
-        }
-    }
-
-    listaCarrito.splice(indice, 1);
-
-    guardarDatos();
-    mostrarCarrito();
-    actualizarStock();
-    actualizarContador();
-}
 
 function vaciarCarrito() {
     for (let i = 0; i < listaCarrito.length; i++) {
