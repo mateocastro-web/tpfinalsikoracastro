@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lOW CARRITO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>LOW CORTISOL</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="index.html#hombres">Hombres</a>
+            <a href="index.html#mujeres">Mujeres</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="carrito">
+            <h2>MI CARRITO</h2>
+
+            <div id="productos-carrito"></div>
+
+            <h3 class="total">TOTAL: <span id="total-carrito">$0</span></h3>
+
+            <div class="acciones">
+                <button onclick="vaciarCarrito()">Vaciar carrito</button>
+                <button onclick="mostrarFormulario()">Finalizar compra</button>
+            </div>
+        </section>
+
+        
+
+<section class="seccion-formulario" id="seccion-formulario">
+
+    <h2>DATOS PARA LA COMPRA</h2>
+
+    <form id="formulario-compra" onsubmit="finalizarCompra(event)" >
+
+        <input type="text" id="nombre" placeholder="Nombre" >
+
+        <input type="text" id="apellido" placeholder="Apellido" >
+
+        <input type="text" id="direccion" placeholder="Dirección" >
+
+        <input type="text" id="codigo-postal" placeholder="Código postal" >
+
+        <p>Medio de pago:</p>
+
+        <select id="pago" required>
+            <option value="">Elegir</option>
+            <option value="Tarjeta de crédito">Tarjeta de crédito</option>
+        </select>
+
+        <button type="submit">COMPRAR</button>
+
+    </form>
+
+</section>
+
+</section>
+
+
+        </section>
+
+        <div id="confirmacion"></div>
+        <section class="historial">
+            <h2>COMPRAS REGISTRADAS</h2>
+            <div id="resultados-compras"></div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOW CORTISOL</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>LOW CORTISOL</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="#hombres">Hombres</a>
+            <a href="#mujeres">Mujeres</a>
+            <a href="carrito.html">Ver carrito</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="productos" id="hombres">
+            <h2>HOMBRES</h2>
+
+            <div class="contenedor-productos">
+
+                <div class="producto">
+                    <h3>Nike Air Max</h3>
+                    <p class="precio">$120.000</p>
+                    <p>Stock disponible: <span id="stock-airmax">5</span></p>
+                    <button onclick="agregarAlCarrito('airmax')">
+                        Agregar al carrito
+                    </button>
+                </div>
+
+                <div class="producto">
+                    <h3>Adidas Campus</h3>
+                    <p class="precio">$100.000</p>
+                    <p>Stock disponible: <span id="stock-campus">4</span></p>
+                    <button onclick="agregarAlCarrito('campus')">
+                        Agregar al carrito
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="productos" id="mujeres">
+            <h2>MUJERES</h2>
+
+            <div class="contenedor-productos">
+
+                <div class="producto">
+                    <h3>Nike Dunk Low</h3>
+                    <p class="precio">$110.000</p>
+                    <p>Stock disponible: <span id="stock-dunk">6</span></p>
+                    <button onclick="agregarAlCarrito('dunk')">
+                        Agregar al carrito
+                    </button>
+                </div>
+
+                <div class="producto">
+                    <h3>Adidas Forum</h3>
+                    <p class="precio">$115.000</p>
+                    <p>Stock disponible: <span id="stock-forum">3</span></p>
+                    <button onclick="agregarAlCarrito('forum')">
+                        Agregar al carrito
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>

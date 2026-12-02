@@ -1,0 +1,139 @@
+body {
+    background-color: #eeeeee;
+    color: black;
+    margin: 0;
+}
+
+header {
+    background-color: #222222;
+    color: white;
+   text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+nav {
+    margin: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.productos {
+    text-align: center;
+    padding: 20px;
+}
+
+.contenedor-productos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.producto {
+    background-color: white;
+    border: 1px solid gray;
+    width: 220px;
+    padding: 15px;
+    margin: 10px;
+}
+
+.precio {
+    color: #d66b00;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+button {
+    background-color: #333333;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.carrito {
+    background-color: white;
+    margin: 30px;
+    padding: 20px;
+}
+
+.carrito h2,
+.historial h2,
+.seccion-formulario h2 {
+    text-align: center;
+}
+
+.item-carrito {
+    border-bottom: 1px solid gray;
+    padding: 15px;
+}
+
+.total {
+    text-align: right;
+}
+
+.acciones {
+    text-align: center;
+}
+
+.seccion-formulario {
+    display: none;
+    background-color: white;
+    margin: 30px auto;
+    padding: 20px;
+    width: 60%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+form p {
+    margin-bottom: 0;
+}
+
+form input,
+form select {
+    padding: 8px;
+    border: 1px solid gray;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+.historial {
+    background-color: white;
+    margin: 30px;
+    padding: 20px;
+}
+
+.compra {
+    background-color: #eeeeee;
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+#confirmacion {
+    text-align: center;
+    color: green;
+}
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
